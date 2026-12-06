@@ -41,7 +41,7 @@ jobs:
       # console, all year since 2026-11-03 (Halloween before it). Switching the
       # look is the `theme` line alone; the READMEs point at the file, not at a
       # look.
-      - uses: gfazioli/glancecard@262c0fdff05dce671837791ef18398ac7002831d # v0.10.0
+      - uses: gfazioli/glancecard@v1
         with:
           repos: |
             wpbones/WPBones
