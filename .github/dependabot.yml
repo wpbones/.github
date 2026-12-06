@@ -1,5 +1,5 @@
-# A new glancecard (or actions/checkout) release becomes a pull request that
-# bumps the pinned SHA in .github/workflows/glancecard.yml.
+# A new actions/checkout release becomes a pull request that bumps its pinned
+# SHA; glancecard rides @v1, which follows every 1.x release, until a @v2.
 version: 2
 updates:
   - package-ecosystem: github-actions
